@@ -4,32 +4,8 @@ It is a simple implementation of a single qubit or a two-qubit system in C++.
 no wibcoding
 
 ## Examples
-One Qbit
 
-```c++
-#include "qubit.hpp"
-
-int main() {
-    Qubit q(1.0, 0.0);
-    q.print();
-
-    return 0;
-}
-```
-
-Two Qbit
-```c++
-#include "qubitsystem.hpp"
-
-int main() {
-    QubitSystem qs(1.0, 0.0, 0.0, 0.0);
-    q.print();
-
-    return 0;
-}
-```
-
-## Gates
+### Gates
 One Qbit:
 X and H
 
