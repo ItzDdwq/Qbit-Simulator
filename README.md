@@ -35,7 +35,7 @@ int main() {
     qs.gateH(1); // 1 or 2 qbit
     qs.gateCnot(); // entanglement
 
-    q.print();
+    qs.print();
 
     return 0;
 }
