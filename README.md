@@ -1,6 +1,7 @@
 # Qbit-Simulator
 It is a simple implementation of a single qubit or a two-qubit system in C++.
 
+no wibcoding
 
 ## Examples
 One Qbit
@@ -62,4 +63,20 @@ int main() {
 
     return 0;
 }
+```
+
+
+## Build 
+You can use any compiler, but for example I will use G++.
+
+Linux: 
+```bash
+g++ main.cpp -o main
+./main
+```
+
+Windows:
+```bash
+g++ main.cpp -o main
+./main.exe
 ```
