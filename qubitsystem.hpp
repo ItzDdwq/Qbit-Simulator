@@ -16,8 +16,6 @@ struct QubitSystem {
         state[3] = three;
     }
 
-    
-
     void gateH(int qubit) {
         if (qubit == 1) {
             Complex new0 = (state[0] + state[2]) * invSqrt;
