@@ -62,7 +62,8 @@ struct QubitSystem {
         const char* names[4] = {"|00>", "|01>", "|10>", "|11>"};
         for (int i = 0; i < 4; i++) {
             std::cout << names[i] << ": " << state[i] << "(шанс: " << std::norm(state[i]) * 100 << "%)\n";
-        } 
+        }
+        std::cout << "\n";
     }
 
     int measure() {
