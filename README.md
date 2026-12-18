@@ -46,14 +46,8 @@ int main() {
 ## Build 
 You can use any compiler, but for example I will use G++.
 
-Linux: 
+Linux / Windows: 
 ```bash
 g++ main.cpp -o main
 ./main
-```
-
-Windows:
-```bash
-g++ main.cpp -o main
-./main.exe
 ```
