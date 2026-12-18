@@ -28,5 +28,6 @@ struct Qubit {
 
     void print() {
         std::cout << "Alpha: " << al << ", Beta: " << be << "\n";
+        std::cout << "\n";
     }
 };
