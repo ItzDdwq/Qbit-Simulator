@@ -24,7 +24,7 @@ int main() {
 ```
 
 Two Qbits:
-X, H and CNOT
+X, H, CNOT and Measure
 
 ```c++
 #include "qubitsystem.hpp"
@@ -34,6 +34,7 @@ int main() {
     qs.gateX(1); // 1 or 2 qbit
     qs.gateH(1); // 1 or 2 qbit
     qs.gateCnot(); // entanglement
+    qs.measure(); // qubit measurement
 
     qs.print();
 
