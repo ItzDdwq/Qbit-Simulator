@@ -1,4 +1,5 @@
 #include <iostream>
+#include <random>
 #include <complex>
 
 using Complex = std::complex<double>;
@@ -62,5 +63,25 @@ struct QubitSystem {
         for (int i = 0; i < 4; i++) {
             std::cout << names[i] << ": " << state[i] << "(шанс: " << std::norm(state[i]) * 100 << "%)\n";
         } 
+    }
+
+    int measure() {
+        std::random_device rd;
+        std::mt19937 gen(rd());
+        std::uniform_real_distribution<> dis(0.0, 1.0);
+    
+        double r = dis(gen);
+        double cumulative = 0.0;
+        
+        for (int i = 0; i < 4; i++) {
+            cumulative += std::norm(state[i]);
+            if (r < cumulative) {
+                for (int j = 0; j < 4; j++) {
+                    state[j] = (j == i) ? Complex(1.0, 0.0) : Complex(0.0, 0.0);
+                }
+                return i;
+            }
+        }
+        return -1;
     }
 };
